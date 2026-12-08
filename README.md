@@ -26,7 +26,7 @@ Full list: [upstream PRs](https://github.com/search?q=is%3Apr+author%3Areeve25+-
 
 | Project | What it does | Result |
 |---|---|---|
-| [vulnprio](https://github.com/reeve25/vulnprio) | Ranks container vulnerabilities by exploit likelihood (CISA KEV, EPSS, CVSS); GitHub Action that comments ranked findings on PRs | 883 High/Critical findings → 140 that need action across 4 public images; 61 tests; read p95 ≤ 121 ms in a 343-request AWS load test. [Live demo](https://reeve25.github.io/vulnprio/) |
+| [vulnprio](https://github.com/reeve25/vulnprio) | Ranks container vulnerabilities by exploit likelihood (CISA KEV, EPSS, CVSS); GitHub Action that comments ranked findings on PRs | 883 High/Critical findings → 140 that need action across 4 public images; 61 tests; read p95 ≤ 121 ms in a 343-request AWS latency check. [Live demo](https://reeve25.github.io/vulnprio/) |
 | [civic-eval](https://github.com/reeve25/civic-eval) | Eval harness for a government-services AI assistant: cited state-law facts, prompt injection, PII leakage, over-refusal | 63 scenarios, 3 models × 3 runs; 20 of 63 failed runs were scorer errors, not model errors |
 | [FeelInk](https://github.com/reeve25/capital-hacks-5) | A tutor draws on a laptop; a blind student feels it as vibration on an Android phone and hears the labels | 3rd place, Health + Accessibility, Capital Hacks 5.0; tested end to end on a Pixel 8 |
 | [FantasyFootball](https://github.com/reeve25/FantasyFootball) | XGBoost weekly projections | MAE 4.71 on 25,903 player-weeks, walk-forward validation; 235 tests |
