@@ -1,6 +1,6 @@
 # Reeve Masilamani
 
-AI / agent engineer. I build LLM systems and prove they work: held-out evals, regression tests in CI, and traces from real use.
+Software engineer, AI. I build LLM systems and prove they work: held-out evals, regression tests in CI, and traces from real use.
 UC Davis B.S. Computer Science, new grad June 2027. Right now: agents, LLM evaluation and security tooling, and the infrastructure under them.
 
 ### What I build
